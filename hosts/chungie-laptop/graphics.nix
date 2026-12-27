@@ -28,5 +28,5 @@
     };
   };
 
-  services.switcheroo-control.enable = true;
+  services.switcherooControl.enable = true;
 }
