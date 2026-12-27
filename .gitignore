@@ -1,13 +1,6 @@
-# Nix build outputs
 result
 result-*
-
-# Direnv
 .direnv
-
-# Editor backups and swap
-*.swp
-*~
-*.bak
-.vscode/
-.idea/
+.envrc
+*.backup.*
+.DS_Store

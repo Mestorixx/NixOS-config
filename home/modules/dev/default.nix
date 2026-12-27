@@ -21,7 +21,7 @@
       ll = "eza -l --icons";
       la = "eza -la --icons";
       cat = "bat";
-      rebuild = "nh os switch";
+      # Use `just switch` from the configuration repository instead.
     };
   };
 
